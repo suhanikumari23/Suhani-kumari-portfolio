@@ -1,0 +1,403 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080d18;
+  color: white;
+  font-family: sans-serif;
+}
+
+.portfolio {
+  overflow: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #080d18;
+  border-bottom: 1px solid #263b4b;
+}
+
+.logo {
+  color: #38e8ff;
+  font-size: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: #38e8ff;
+}
+
+/* HOME */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  padding-top: 110px; /* Adjust this value to create space below the navbar */
+}
+
+.code-text {
+  color: #38e8ff;
+  margin-bottom: 20px;
+}
+
+.hero-name {
+  color: #a0a0a0;
+  font-size: 55px;
+  margin-bottom: 30px; /* Space below your name */
+}
+
+.hero-role {
+  color: #a0a0a0;
+  font-size: 23px;
+  font-weight: 400;
+  margin-top: 0;
+  animation: gentleFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.hero-description {
+  color: #bdc8d5;
+  margin: 0 25px;
+  line-height: 1.7;
+}
+.download-icon {
+  font-size: 22px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+.projects-btn {
+  display: inline-block;
+  padding: 13px 25px;
+  color: #38ff6d;
+  border: 1px solid #38ff6d;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.projects-btn:hover {
+  background: #38ff6d;
+  color: #080d18;
+  box-shadow: 0 0 15px #38ff6d;
+}
+
+.primary-btn {
+  padding: 13px 25px;
+  color: #38e8ff;
+  border: 1px solid #38e8ff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #38e8ff;
+  color: #080d18;
+}
+
+.scroll-text {
+  margin-top: 70px;
+  color: #38e8ff;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+  padding: 90px 8%;
+  min-height: 70vh;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 38px;
+  color: #38e8ff;
+  text-shadow: 0 0 15px #38e8ff;
+  margin-bottom: 55px;
+}
+
+/* ABOUT */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  line-height: 1.8;
+}
+
+.about-content h3 {
+  color: grey;
+  text-align: left;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #f1f3f5;
+  text-align: justify;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.about-card,
+.skill-card,
+.project-card,
+.experience-card,
+.contact-card {
+  border: 1px solid #38e8ff;
+  border-radius: 10px;
+  padding: 25px;
+  background: #101827;
+  box-shadow: 0 0 12px #0b5260;
+}
+
+.about-card h3 {
+  color: #38e8ff;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.skill-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #38e8ff;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #263445;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #38e8ff, #a5ff50);
+  border-radius: 20px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.project-card {
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #38e8ff;
+}
+
+.project-card h3 {
+  color: #38e8ff;
+  margin-bottom: 20px;
+}
+
+.project-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.project-card span {
+  color: #a5ff50;
+  font-size: 12px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+  margin-bottom: 25px;
+  line-height: 2;
+}
+
+.experience-card h3 {
+  color: #38e8ff;
+}
+
+.experience-card p {
+  color: #cbd5e1;
+}
+
+.experience-card span {
+  color: #a5ff50;
+  font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+  padding: 90px 8%;
+  min-height: 70vh;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  line-height: 2;
+}
+
+.contact-content h3 {
+  color: #38e8ff;
+  margin-bottom: 20px;
+}
+
+.contact-content p {
+  color: #cbd5e1;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #263b4b;
+  color: #38e8ff;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .about-content,
+  .skills-grid,
+  .projects-grid,
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+}
+/* NAME */
+.hero-name {
+  color: #ffffff;
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+/* MOVING ROLE */
+.hero-role {
+  color: #a0a0a0;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 25px;
+  animation: gentleFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* RESUME BUTTON */
+.resume-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  color: #38e8ff;
+  border: 1px solid #38e8ff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: #38e8ff;
+  color: #080d18;
+  box-shadow: 0 0 15px #38e8ff;
+}
+
+/* SCROLL DOWN */
+.scroll-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 65px;
+  color: #888888;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.scroll-text span {
+  font-size: 22px;
+  animation: moveUpDown 1.5s infinite;
+}
